@@ -14,49 +14,79 @@
     <div class="dashboard-container">
         <header>
             <h1 class="title">Machine Communication Tester</h1>
-            <p class="subtitle">Phase 1: Static Interface</p>
+            <p class="subtitle">Phase 2: Communication Experiment</p>
         </header>
 
-        <main class="dashboard-card">
-            <!-- Status Section -->
-            <section class="status-section">
-                <div class="status-item" id="frontend-status">
-                    <span class="status-label">Frontend</span>
-                    <span class="status-indicator online">
-                        <span class="dot">🟢</span> Online
-                    </span>
-                </div>
-                
-                <div class="status-item" id="backend-status">
-                    <span class="status-label">Backend</span>
-                    <span class="status-indicator untested">
-                        <span class="dot">⚪</span> Not tested
-                    </span>
-                </div>
+        <main class="dashboard-layout">
+            <!-- Status Tester Card -->
+            <div class="dashboard-card">
+                <!-- Status Section -->
+                <section class="status-section">
+                    <div class="status-item" id="frontend-status">
+                        <span class="status-label">Frontend</span>
+                        <span class="status-indicator online">
+                            <span class="dot">🟢</span> Online
+                        </span>
+                    </div>
+                    
+                    <div class="status-item" id="backend-status">
+                        <span class="status-label">Backend</span>
+                        <span class="status-indicator untested">
+                            <span class="dot">⚪</span> Not tested
+                        </span>
+                    </div>
 
-                <div class="status-item" id="target-status">
-                    <span class="status-label">Target Machine</span>
-                    <span class="status-indicator untested">
-                        <span class="dot">⚪</span> Not tested
-                    </span>
-                </div>
-            </section>
+                    <div class="status-item" id="target-status">
+                        <span class="status-label">Target Machine</span>
+                        <span class="status-indicator untested">
+                            <span class="dot">⚪</span> Not tested
+                        </span>
+                    </div>
+                </section>
 
-            <!-- Actions Section -->
-            <section class="actions-section">
-                <button id="btn-test-backend" class="btn btn-primary">Test Backend</button>
-                <button id="btn-test-target" class="btn btn-secondary">Test Target</button>
-            </section>
+                <!-- Actions Section -->
+                <section class="actions-section">
+                    <button id="btn-test-backend" class="btn btn-primary">Test Backend</button>
+                    <button id="btn-test-target" class="btn btn-secondary">Test Target</button>
+                </section>
 
-            <!-- Response Section -->
-            <section class="response-section">
-                <h3 class="response-header">Response:</h3>
-                <div id="response-output" class="response-console">Waiting...</div>
-            </section>
+                <!-- Response Section -->
+                <section class="response-section">
+                    <h3 class="response-header">Response:</h3>
+                    <div id="response-output" class="response-console">Waiting...</div>
+                </section>
+            </div>
+
+            <!-- Two-person Communication Test Card -->
+            <div class="dashboard-card chat-card">
+                <header class="card-header-inner">
+                    <h2 class="card-title-inner">Two-person Communication Test</h2>
+                    <div id="chat-status" class="chat-status-text"></div>
+                </header>
+
+                <section class="chat-form">
+                    <div class="input-group">
+                        <label for="chat-username">User name:</label>
+                        <input type="text" id="chat-username" placeholder="Enter your name" maxlength="20">
+                    </div>
+                    <div class="input-group">
+                        <label for="chat-message">Message:</label>
+                        <textarea id="chat-message" placeholder="Type a message..." rows="2" maxlength="200"></textarea>
+                    </div>
+                    <button id="btn-send-message" class="btn btn-primary">Send</button>
+                </section>
+
+                <section class="chat-messages-section">
+                    <h3 class="messages-header">Messages:</h3>
+                    <div id="chat-messages-list" class="messages-list">
+                        <div class="empty-messages">Waiting...</div>
+                    </div>
+                </section>
+            </div>
         </main>
 
         <footer>
-            <p class="footer-text">Static Site Mode • No Network Requests</p>
+            <p class="footer-text">Communication Mode • Secure API Intermediate</p>
         </footer>
     </div>
 
