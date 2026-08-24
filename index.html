@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Machine Communication Tester</title>
+    <!-- Premium Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <h1 class="title">Machine Communication Tester</h1>
+            <p class="subtitle">Phase 1: Static Interface</p>
+        </header>
+
+        <main class="dashboard-card">
+            <!-- Status Section -->
+            <section class="status-section">
+                <div class="status-item" id="frontend-status">
+                    <span class="status-label">Frontend</span>
+                    <span class="status-indicator online">
+                        <span class="dot">🟢</span> Online
+                    </span>
+                </div>
+                
+                <div class="status-item" id="backend-status">
+                    <span class="status-label">Backend</span>
+                    <span class="status-indicator untested">
+                        <span class="dot">⚪</span> Not tested
+                    </span>
+                </div>
+
+                <div class="status-item" id="target-status">
+                    <span class="status-label">Target Machine</span>
+                    <span class="status-indicator untested">
+                        <span class="dot">⚪</span> Not tested
+                    </span>
+                </div>
+            </section>
+
+            <!-- Actions Section -->
+            <section class="actions-section">
+                <button id="btn-test-backend" class="btn btn-primary">Test Backend</button>
+                <button id="btn-test-target" class="btn btn-secondary">Test Target</button>
+            </section>
+
+            <!-- Response Section -->
+            <section class="response-section">
+                <h3 class="response-header">Response:</h3>
+                <div id="response-output" class="response-console">Waiting...</div>
+            </section>
+        </main>
+
+        <footer>
+            <p class="footer-text">Static Site Mode • No Network Requests</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
